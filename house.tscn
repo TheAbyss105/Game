@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://3xcauy4iaxa8"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_yolqj"]
+
+[node name="House" type="Sprite2D" unique_id=100981005]
+texture = SubResource("CanvasTexture_yolqj")
