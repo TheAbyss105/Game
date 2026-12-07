@@ -1,6 +1,15 @@
 [gd_scene format=3 uid="uid://3xcauy4iaxa8"]
 
-[sub_resource type="CanvasTexture" id="CanvasTexture_yolqj"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_g5ubp"]
+load_path = "res://.godot/imported/House.png-f6a3be40dda3704a6798723cf9afa2e3.ctex"
 
-[node name="House" type="Sprite2D" unique_id=100981005]
-texture = SubResource("CanvasTexture_yolqj")
+[node name="House" type="StaticBody2D" unique_id=296850607]
+position = Vector2(578, 327.99997)
+scale = Vector2(8.4, 8.4)
+metadata/_edit_group_ = true
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1021784247]
+polygon = PackedVector2Array(10.952385, 5.357147, 10.833336, 11.071434, -9.880955, 10.952389, -10.238094, -10.35714, 10.833336, -10.2380905, 11.071434, -1.6666603, 13.690475, -1.547615, 13.571434, -11.666662, 12.619049, -12.85714, -12.738098, -12.976187, -12.738098, 13.095245, -11.428574, 13.809532, 12.619049, 13.928577, 13.571434, 12.738102, 13.928574, 6.5476265, 12.976196, 5.119053)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=164039901]
+texture = SubResource("CompressedTexture2D_g5ubp")

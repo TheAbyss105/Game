@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://dqdg81efctwaj"]
+
+[ext_resource type="PackedScene" uid="uid://3xcauy4iaxa8" path="res://house.tscn" id="1_r305v"]
+[ext_resource type="Script" uid="uid://cv2bhh5jyohes" path="res://player.gd" id="2_gx2gx"]
+[ext_resource type="Texture2D" uid="uid://con0r4dqd1iir" path="res://Assets/Player/walk_1.svg" id="3_xhal0"]
+[ext_resource type="Texture2D" uid="uid://f0f7ntg7e1v1" path="res://Assets/Player/walk_2.svg" id="4_b54qk"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2m5a4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_xhal0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_b54qk")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 3.0
+}]
+
+[node name="Start" type="Node2D" unique_id=488077629]
+
+[node name="House" parent="." unique_id=100981005 instance=ExtResource("1_r305v")]
+position = Vector2(589, 322.99997)
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=426788145]
+position = Vector2(572, 343)
+scale = Vector2(2, 2)
+script = ExtResource("2_gx2gx")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player" unique_id=574444673]
+position = Vector2(26, -26)
+scale = Vector2(2.04, 2.04)
+sprite_frames = SubResource("SpriteFrames_2m5a4")
+animation = &"walk"
+frame_progress = 0.7316752
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Player" unique_id=1657398281]
+polygon = PackedVector2Array(29, -36, 29, -26, 33, -26, 33, -19, 31, -19, 31, -9, 13, -9, 13, -19, 11, -19, 11, -25, 15, -25, 15, -36)
