@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dqdg81efctwaj"]
 
 [ext_resource type="PackedScene" uid="uid://3xcauy4iaxa8" path="res://house.tscn" id="1_r305v"]
+[ext_resource type="Script" uid="uid://dixaegqhypl1m" path="res://start.gd" id="1_xhal0"]
 [ext_resource type="Script" uid="uid://cv2bhh5jyohes" path="res://player.gd" id="2_gx2gx"]
 [ext_resource type="Texture2D" uid="uid://con0r4dqd1iir" path="res://Assets/Player/walk_1.svg" id="3_xhal0"]
 [ext_resource type="Texture2D" uid="uid://f0f7ntg7e1v1" path="res://Assets/Player/walk_2.svg" id="4_b54qk"]
@@ -20,6 +21,7 @@ animations = [{
 }]
 
 [node name="Start" type="Node2D" unique_id=488077629]
+script = ExtResource("1_xhal0")
 
 [node name="House" parent="." unique_id=100981005 instance=ExtResource("1_r305v")]
 position = Vector2(589, 322.99997)
