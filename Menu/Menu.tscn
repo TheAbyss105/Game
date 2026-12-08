@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://db3bebay2rxou"]
+
+[ext_resource type="Script" uid="uid://do6xsffdwhulb" path="res://Menu/Buttons/start.gd" id="1_u03px"]
+[ext_resource type="Script" uid="uid://e1y15knjtk6w" path="res://Menu/Buttons/options.gd" id="2_crea4"]
+[ext_resource type="Script" uid="uid://byikxxkj4p6uu" path="res://Menu/Buttons/quit.gd" id="3_w32jx"]
+[ext_resource type="Texture2D" uid="uid://b16ju5ocjnfeo" path="res://Menu/logo_test.png" id="4_crea4"]
+
+[node name="Menu" type="Node2D" unique_id=2065194918]
+
+[node name="Start" type="Button" parent="." unique_id=399855468]
+offset_left = 930.0
+offset_top = 518.0
+offset_right = 1147.5203
+offset_bottom = 558.0
+text = "Start"
+flat = true
+script = ExtResource("1_u03px")
+metadata/_edit_group_ = true
+
+[node name="Options" type="Button" parent="." unique_id=990324459]
+offset_left = 930.0
+offset_top = 558.0
+offset_right = 1147.5203
+offset_bottom = 598.0
+text = "Options"
+flat = true
+script = ExtResource("2_crea4")
+metadata/_edit_group_ = true
+
+[node name="Quit" type="Button" parent="." unique_id=115124793]
+offset_left = 930.0
+offset_top = 598.0
+offset_right = 1147.5203
+offset_bottom = 638.0
+text = "Quit"
+flat = true
+script = ExtResource("3_w32jx")
+metadata/_edit_group_ = true
+
+[node name="LogoTest" type="Sprite2D" parent="." unique_id=991662382]
+position = Vector2(496, 333)
+texture = ExtResource("4_crea4")
+
+[connection signal="pressed" from="Start" to="Start" method="_on_button_pressed"]
+[connection signal="pressed" from="Options" to="Start" method="_on_button_pressed"]
+[connection signal="pressed" from="Quit" to="Quit" method="_on_button_pressed"]
