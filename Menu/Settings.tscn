@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://comhhdn3mlbrv"]
+
+[ext_resource type="Script" uid="uid://c7svswe7gf5vc" path="res://Menu/settings.gd" id="1_cx5vk"]
+
+[node name="Settings" type="Node2D" unique_id=1752114251]
+script = ExtResource("1_cx5vk")
+
+[node name="Button" type="Button" parent="." unique_id=749612730]
+offset_left = 64.0
+offset_top = 64.0
+offset_right = 512.0
+offset_bottom = 128.0
+text = "Exit"
+
+[connection signal="pressed" from="Button" to="." method="_exit_pressed"]

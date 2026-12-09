@@ -11,6 +11,4 @@ func _process(delta: float) -> void:
 	pass
 
 func _on_button_pressed():
-	pass
-	#print("options pressed")
-	#get_tree().change_scene_to_file("res://Start.tscn")
+	get_tree().change_scene_to_file("res://Menu/Settings.tscn")

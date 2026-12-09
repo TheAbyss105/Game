@@ -8,39 +8,39 @@
 [node name="Menu" type="Node2D" unique_id=2065194918]
 
 [node name="Start" type="Button" parent="." unique_id=399855468]
-offset_left = 930.0
-offset_top = 518.0
-offset_right = 1147.5203
-offset_bottom = 558.0
+offset_left = 1062.0
+offset_top = 584.0
+offset_right = 1279.5203
+offset_bottom = 624.0
 text = "Start"
 flat = true
 script = ExtResource("1_u03px")
 metadata/_edit_group_ = true
 
 [node name="Options" type="Button" parent="." unique_id=990324459]
-offset_left = 930.0
-offset_top = 558.0
-offset_right = 1147.5203
-offset_bottom = 598.0
+offset_left = 1062.0
+offset_top = 624.0
+offset_right = 1279.5203
+offset_bottom = 664.0
 text = "Options"
 flat = true
 script = ExtResource("2_crea4")
 metadata/_edit_group_ = true
 
 [node name="Quit" type="Button" parent="." unique_id=115124793]
-offset_left = 930.0
-offset_top = 598.0
-offset_right = 1147.5203
-offset_bottom = 638.0
+offset_left = 1062.0
+offset_top = 664.0
+offset_right = 1279.5203
+offset_bottom = 704.0
 text = "Quit"
 flat = true
 script = ExtResource("3_w32jx")
 metadata/_edit_group_ = true
 
 [node name="LogoTest" type="Sprite2D" parent="." unique_id=991662382]
-position = Vector2(496, 333)
+position = Vector2(640, 360)
 texture = ExtResource("4_crea4")
 
 [connection signal="pressed" from="Start" to="Start" method="_on_button_pressed"]
-[connection signal="pressed" from="Options" to="Start" method="_on_button_pressed"]
+[connection signal="pressed" from="Options" to="Options" method="_on_button_pressed"]
 [connection signal="pressed" from="Quit" to="Quit" method="_on_button_pressed"]
