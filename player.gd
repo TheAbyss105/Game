@@ -5,6 +5,9 @@ const SPEED = 300.0
 @onready var animated_sprite = $AnimatedSprite2D
 @onready var window_size: Vector2 = get_viewport_rect().size
 
+
+var justRunning = false
+
 func _ready() -> void:
 	pass
 
@@ -30,8 +33,16 @@ func _physics_process(delta: float) -> void:
 		velocity.y = ydirection * SPEED
 	else:
 		velocity.y = move_toward(velocity.x, 0, SPEED)
-	if (velocity.x != 0) && (velocity.y != 0):
+	
+	if (velocity.x != 0) or (velocity.y != 0):
+		if !justRunning:
+			animated_sprite.set_frame(0)
 		animated_sprite.play("walk")
+		justRunning = true
+	else:
+		animated_sprite.stop()
+		animated_sprite.set_frame(1)
+		justRunning = false
 		
 	position = position.clamp(Vector2.ZERO, window_size)
 	move_and_slide()
