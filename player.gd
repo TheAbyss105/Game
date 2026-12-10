@@ -44,5 +44,4 @@ func _physics_process(delta: float) -> void:
 		animated_sprite.set_frame(1)
 		justRunning = false
 		
-	position = position.clamp(Vector2.ZERO, window_size)
 	move_and_slide()
